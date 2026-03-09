@@ -199,3 +199,41 @@ grid-template-columns:repeat(2,1fr);
 }
 
 }
+
+/* Recent Searches */
+.recent-searches{
+    margin-top:20px;
+    text-align:center;
+}
+
+#recent-list{
+    margin-top:10px;
+}
+
+.recent-btn{
+    background:#667eea;
+    color:white;
+    border:none;
+    padding:8px 12px;
+    margin:5px;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+.recent-btn:hover{
+    background:#5563c1;
+}
+
+#clear-history{
+    margin-top:10px;
+    padding:6px 12px;
+    border:none;
+    background:#ff4d4d;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+#clear-history:hover{
+    background:#cc0000;
+}

@@ -1,34 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SkyFetch - Weather Dashboard</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    
-    <!-- Axios CDN -->
-    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
-    
-    <!-- Your JavaScript -->
-    <script src="app.js"></script>
-</body>
-</html>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SkyFetch - Weather Dashboard</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<!DOCTYPE html>
-<html lang="en">
 
 <head>
 <meta charset="UTF-8">
-<title>SkyFetch Weather</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SkyFetch Weather Dashboard</title>
+<link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -42,6 +19,13 @@
         <button id="search-btn">Search</button>
     </div>
 
+    <!-- Recent Searches -->
+    <div id="recent-searches" class="recent-searches">
+        <h3>Recent Searches</h3>
+        <div id="recent-list"></div>
+        <button id="clear-history">Clear History</button>
+    </div>
+
     <div id="weather-display">
         <div class="welcome-message">
             <h2>Welcome to SkyFetch!</h2>
@@ -51,7 +35,10 @@
 
 </div>
 
+<!-- Axios CDN -->
 <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+<!-- App Script -->
 <script src="app.js"></script>
 
 </body>
