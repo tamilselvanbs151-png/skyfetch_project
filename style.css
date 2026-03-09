@@ -1,0 +1,239 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    max-width: 500px;
+    width: 100%;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 1rem;
+}
+
+#weather-display {
+    margin-top: 30px;
+}
+
+.loading {
+    color: #667eea;
+    font-size: 1.1rem;
+}
+
+.weather-info {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.city-name {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.temperature {
+    font-size: 3.5rem;
+    color: #667eea;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.description {
+    font-size: 1.3rem;
+    color: #555;
+    text-transform: capitalize;
+    margin-bottom: 15px;
+}
+
+.weather-icon {
+    width: 100px;
+    height: 100px;
+}
+/* Container & Search Styling */
+.container {
+    max-width: 600px;
+    margin: 50px auto;
+    text-align: center;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.search-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+    justify-content: center;
+}
+
+#city-input {
+    flex: 1;
+    padding: 12px 20px;
+    border: 2px solid #ddd;
+    border-radius: 25px;
+    outline: none;
+    font-size: 1rem;
+}
+
+#city-input:focus {
+    border-color: #667eea;
+}
+
+#search-btn {
+    padding: 12px 25px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+#search-btn:hover {
+    transform: scale(1.05);
+}
+
+#search-btn:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+/* Step 5.2: Spinner Animation */
+.loading-container {
+    margin: 40px 0;
+}
+
+.spinner {
+    width: 50px;
+    height: 50px;
+    border: 5px solid #f3f3f3;
+    border-top: 5px solid #667eea;
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* Step 3.4: Error Styling */
+.error-message {
+    background: #ffe5e5;
+    color: #d9534f;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 5px solid #d9534f;
+    margin-top: 20px;
+}
+
+/* --- Forecast Section Layout --- */
+/* Forecast Section Styling */
+.forecast-section{
+margin-top:30px;
+border-top:2px solid #eee;
+padding-top:20px;
+}
+
+.forecast-container{
+display:grid;
+grid-template-columns:repeat(5,1fr);
+gap:15px;
+}
+
+.forecast-card{
+background:#f4f6ff;
+padding:15px;
+border-radius:12px;
+text-align:center;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.forecast-card:hover{
+transform:translateY(-5px);
+}
+
+.forecast-card img{
+width:50px;
+}
+
+@media(max-width:768px){
+
+.forecast-container{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+/* Recent Searches */
+.recent-searches{
+    margin-top:20px;
+    text-align:center;
+}
+
+#recent-list{
+    margin-top:10px;
+}
+
+.recent-btn{
+    background:#667eea;
+    color:white;
+    border:none;
+    padding:8px 12px;
+    margin:5px;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+.recent-btn:hover{
+    background:#5563c1;
+}
+
+#clear-history{
+    margin-top:10px;
+    padding:6px 12px;
+    border:none;
+    background:#ff4d4d;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+#clear-history:hover{
+    background:#cc0000;
+}
